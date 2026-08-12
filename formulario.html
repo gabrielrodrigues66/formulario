@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>      
+    <h1>Feito por: gabriel rodrigues e andrei lima</h1> <br>
+    <h1>Cadastro usuário</h1> <br>
+<fieldset>  
+    <legend>1 Dados Pessoais</legend>
+    <form action="teste.php" method="post">
+        <label for="nome">nome</label>
+        <input type="text" name="txtnome" id="nome">
+        <label for="email">email</label>
+        <input type="email" name="txtemail" id="email">
+        <label for="senha">senha</label>
+        <input type="password" name="txtsenha" id="senha">
+        <label for="conf.senha">confirmar senha</label>
+        <input type="password" name="txtconfsenha" id="conf.senha">
+         <br><br>
+        <br> idade:
+        <input type="radio" name="txtidade" id="idade">
+        <label for="idade">acima de 17 anos</label>
+        <input type="radio" name="txtidade" id="idade">
+        <label for="idade">abaixo de 17 anos</label>
+    </form>
+</fieldset>
+<br>
+<br>
+<fieldset> 
+    <legend>2 Perfil</legend>
+    <label for="sugestao">descrição</label>
+    <textarea name="txtsugestao" id="sugestao" rows="4"cols="50">
+    </textarea>
+    <label for="carros">Perfil trabalho</label>
+    <select name="carros" id="carros">
+        <option value="audi"> front-End Developer</option>
+    </select>
+    <input type="checkbox" name="nome" id="id" value="valor">
+    <label for="id">progrmador</label>  
+     <input type="checkbox" name="nome" id="id" value="valor">
+    <label for="id">Designer</label>
+     <input type="checkbox" name="nome" id="id" value="valor">
+    <label for="id">Analista</label>
+</fieldset>
+<br>
+    <br>
+</body>
+</html>
